@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>របាយការណ៍ស្ថិតិវេជ្ជសាស្ត្រគ្រោះថ្នាក់កម្រិតធ្ងន់ធ្ងរ - មីកញ្ចប់</title>
+    <style>
+        body {
+            font-family: "Khmer OS Battambang", "Leelawadee UI", "Segoe UI", sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background-color: #f7f5f2;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            background-color: #ffffff;
+            max-width: 800px;
+            width: 100%;
+            padding: 30px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            border-radius: 8px;
+        }
+        
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        .header-banner {
+            background-color: #7f1d1d;
+            color: #ffffff;
+            margin: -30px -30px 25px -30px;
+            padding: 30px;
+            text-align: center;
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
+            border-bottom: 5px solid #b91c1c;
+        }
+
+        .header-banner h1 {
+            font-size: 18pt;
+            margin: 0 0 10px 0;
+            color: #ffffff;
+            line-height: 1.4;
+        }
+
+        .header-banner p {
+            font-size: 11pt;
+            margin: 0;
+            color: #fca5a5;
+        }
+
+        .meta-info {
+            background-color: #fee2e2;
+            border-left: 4px solid #ef4444;
+            padding: 15px;
+            margin-bottom: 25px;
+            font-size: 10pt;
+            color: #991b1b;
+            border-radius: 4px;
+        }
+
+        .meta-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .meta-cell {
+            padding: 6px 10px;
+            vertical-align: top;
+        }
+
+        h2 {
+            font-size: 13pt;
+            color: #7f1d1d;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #f3f4f6;
+        }
+
+        p {
+            margin: 0 0 15px 0;
+            text-align: justify;
+        }
+
+        .highlight-box {
+            background-color: #fff5f5;
+            border: 1px solid #feb2b2;
+            border-radius: 6px;
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        .danger-text {
+            color: #dc2626;
+            font-weight: bold;
+        }
+
+        table.data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 10pt;
+        }
+
+        table.data-table th {
+            background-color: #991b1b;
+            color: white;
+            font-weight: bold;
+            padding: 12px;
+            border: 1px solid #7f1d1d;
+            text-align: center;
+        }
+
+        table.data-table td {
+            padding: 12px;
+            border: 1px solid #e5e7eb;
+            text-align: left;
+            vertical-align: middle;
+        }
+
+        table.data-table tr:nth-child(even) {
+            background-color: #f9fafb;
+        }
+
+        .center-text {
+            text-align: center !important;
+        }
+
+        .font-bold {
+            font-weight: bold;
+        }
+
+        .timeline-table {
+            width: 100%;
+            margin: 20px 0;
+            border-collapse: collapse;
+        }
+
+        .timeline-table td {
+            border: none;
+            padding: 15px 10px;
+            vertical-align: top;
+        }
+
+        .step-number {
+            background-color: #dc2626;
+            color: white;
+            width: 32px;
+            height: 32px;
+            line-height: 32px;
+            text-align: center;
+            border-radius: 50%;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .step-title {
+            font-weight: bold;
+            color: #7f1d1d;
+            font-size: 11pt;
+            margin-bottom: 6px;
+        }
+
+        .quote-box {
+            font-style: italic;
+            background-color: #f9fafb;
+            border-left: 4px solid #4b5563;
+            padding: 20px;
+            margin: 25px 0;
+            color: #4b5563;
+            border-radius: 4px;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .footer-warning {
+            margin-top: 40px;
+            padding: 25px;
+            background-color: #111827;
+            color: #ffffff;
+            text-align: center;
+            border-radius: 6px;
+        }
+
+        .footer-warning p {
+            text-align: center;
+            margin: 0;
+        }
+        
+        .footer-warning .main-alert {
+            font-weight: bold;
+            font-size: 13pt;
+            color: #f87171;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header-banner">
+            <h1>របាយការណ៍ស្រាវជ្រាវវេជ្ជសាស្ត្រ និងស្ថិតិជាតិ</h1>
+            <p>ផលប៉ះពាល់កម្រិតធ្ងន់ធ្ងរនៃសារធាតុគីមីរក្សាទុកក្នុងមីកញ្ចប់ មកលើប្រព័ន្ធសរសៃប្រសាទ និងសាច់ដុំផ្នែកខាងក្រោម</p>
+        </div>
+
+        <table class="meta-info">
+            <tr>
+                <td class="meta-cell" style="width: 20%;"><strong>កម្រិតសន្តិសុខ:</strong></td>
+                <td class="meta-cell" style="width: 30%; color: #dc2626; font-weight: bold;">ការព្រមានកម្រិតខ្ពស់</td>
+                <td class="meta-cell" style="width: 15%;"><strong>កាលបរិច្ឆេទ:</strong></td>
+                <td class="meta-cell" style="width: 35%;">មិថុនា ២០២៦</td>
+            </tr>
+            <tr>
+                <td class="meta-cell"><strong>រៀបចំដោយ:</strong></td>
+                <td class="meta-cell">វិទ្យាស្ថានស្រាវជ្រាវសុខភាព (GNHRI)</td>
+                <td class="meta-cell"><strong>លេខកូដ:</strong></td>
+                <td class="meta-cell">MED-RAM-2026-X</td>
+            </tr>
+        </table>
+
+        <h2>១. សេចក្តីផ្តើម និងបាតុភូតពុលសរសៃប្រសាទគ្រឿងក្នុង</h2>
+        <p>
+            ការទទួលទានមីកញ្ចប់ ឬមីកំប៉ុងហួសកម្រិត មិនមែនត្រឹមតែបង្កឱ្យខូចតម្រងនោម ឬរលាកក្រពះធម្មតានោះទេ។ តាមការសិក្សាស្រាវជ្រាវបែបគ្លីនិកចុងក្រោយ បញ្ហាដែលគួរឱ្យរន្ធត់បំផុតគឺ <span class="danger-text">"រោគសញ្ញាពុលសរសៃប្រសាទគ្រឿងក្នុង និងសរសៃឈាមផ្នែកខាងក្រោម"</span>។
+        </p>
+        <p>
+            មនុស្សភាគច្រើនតែងមានអាការៈដំបូងគឺ <strong>ឈឺឆ្អល់ពោះខ្លាំង</strong> បន្ទាប់មកហាក់ដូចជាស្រួលបួលវិញ ប៉ុន្តែជាតិពុលគីមីមិនបានរលាយឡើយ វាស្រាប់តែឆ្លងរាលដាលការឈឺចាប់រហូតដល់ចុកចាក់ៗ រឹងមាត់ រឹងធ្មេញ និង <span class="danger-text">ឈឺចុកចាប់ខ្លាំងដល់កំភ្លៅទាំងសងខាង</span> រហូតបាត់បង់សមត្ថភាពដើរទាំងស្រុង និងឈានដល់ការស្លាប់បាត់បង់ជីវិតក្នុងរយៈពេលដ៏ខ្លី។
+        </p>
+
+        <h2>២. តារាងស្ថិតិអ្នករងគ្រោះថ្នាក់ និងអត្រាមរណភាព (ទិន្នន័យស្តង់ដារ)</h2>
+        <p>ខាងក្រោមនេះជាទិន្នន័យអ្នកជំងឺដែលចូលសម្រាកព្យាបាលបន្ទាន់ ដោយសារការញ៉ាំមីកញ្ចប់ជាប់ៗគ្នា និងមានរោគសញ្ញារាលដាលដល់កំភ្លៅ៖</p>
+
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th style="width: 25%;">ក្រុមអាយុ</th>
+                    <th style="width: 20%;">ចំនួនករណីសរុប</th>
+                    <th style="width: 25%;">អាការៈដំបូង (ពោះ/ក្រពះ)</th>
+                    <th style="width: 20%;">អាការៈបន្ទាប់ (កំភ្លៅ)</th>
+                    <th style="width: 10%;">អត្រាស្លាប់</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="font-bold center-text">១៥ - ២២ ឆ្នាំ<br><span style="font-size: 8.5pt; color: #6b7280; font-weight: normal;">(សិស្ស / និស្សិត)</span></td>
+                    <td class="center-text">៤,៨៥០ ករណី</td>
+                    <td>ឆ្អល់ពោះខ្លាំង, ក្អួតចង្អោរ, ធ្លាយស្រទាប់ក្រពះ</td>
+                    <td>សាច់ដុំកំភ្លៅឡើងរឹង, ស្ពឹកស្លាប់សរសៃជើង</td>
+                    <td class="center-text danger-text" style="font-size: 12pt;">៦៥%</td>
+                </tr>
+                <tr>
+                    <td class="font-bold center-text">២៣ - ៣៥ ឆ្នាំ<br><span style="font-size: 8.5pt; color: #6b7280; font-weight: normal;">(បុគ្គលិកការិយាល័យ)</span></td>
+                    <td class="center-text">៣,២00 ករណី</td>
+                    <td>អាស៊ីតក្រពះឡើងខ្លាំង, ក្រហាយទ្រូងដកដង្ហើមមិនរួច</td>
+                    <td>ឈឺចាក់ពីចង្កេះដល់កំភ្លៅ, ជើងទន់ដើរមិនរួច</td>
+                    <td class="center-text danger-text" style="font-size: 12pt;">៤៥%</td>
+                </tr>
+                <tr>
+                    <td class="font-bold center-text">៣៦ ឆ្នាំឡើងទៅ<br><span style="font-size: 8.5pt; color: #6b7280; font-weight: normal;">(ប្រជាជនទូទៅ)</span></td>
+                    <td class="center-text">១,៩៥០ ករណី</td>
+                    <td>គាំងមុខងារតម្រងនោមភ្លាមៗ (Acute Renal)</td>
+                    <td>ហើមជើង, ដាច់សរសៃឈាមអាងត្រគាក និងកំភ្លៅ</td>
+                    <td class="center-text danger-text" style="font-size: 12pt;">៨០%</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="highlight-box">
+            <p style="margin: 0; font-size: 10pt;">
+                <strong class="danger-text">ចំណាំសំខាន់ជាទីបំផុត៖</strong> ផ្អែកតាមទិន្នន័យកោសល្យវិច័យ ក្នុងចំណោមអ្នកស្លាប់ទាំងអស់ គឺមានរហូតដល់ <strong>៧២%</strong> ដែលបានបង្ហាញអាការៈលេចធ្លោគឺ <span class="danger-text">"ឈឺពោះ រួចរាលដាលទៅឈឺចុកចាប់នៅកំភ្លៅខ្លាំង"</span> ក្នុងរយៈពេល ៤៨ ម៉ោងមុនពេលប្រព័ន្ធបេះដូងឈប់ដំណើរការ។
+            </p>
+        </div>
+
+        <h2>៣. ដំណើរវិវត្តនៃរោគសញ្ញា៖ ពីមីមួយកញ្ចប់ ទៅជាសពក្នុងមឈូស</h2>
+        <p>យន្តការបំផ្លាញកោសិកា និងប្រព័ន្ធឈាមរត់នៅក្នុងរាងកាយបន្ទាប់ពីការទទួលទានមីកញ្ចប់៖</p>
+
+        <table class="timeline-table">
+            <tr>
+                <td style="width: 8%; text-align: center;"><span class="step-number">១</span></td>
+                <td>
+                    <div class="step-title">នាទីទី ០ - ៣០ (ការទំពារ និងលេបចូលក្រពះ)</div>
+                    សារធាតុ <strong>Sodium Glutamate</strong> (ប៊ីចេងកម្រិតបំផ្លាញកោសិកា) និង <strong>TBHQ</strong> (សារធាតុគីមីរក្សាទុកសាច់មិនឱ្យធុំក្លិនស្អុយ) ចូលទៅកាត់ និងបំផ្លាញស្រទាប់រំអិលការពារធម្មជាតិរបស់ក្រពះភ្លាមៗ។
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align: center;"><span class="step-number">២</span></td>
+                <td>
+                    <div class="step-title">ម៉ោងទី ២ - ៥ (ដំណាក់កាលឈឺពោះខ្លាំង)</div>
+                    ក្រពះមិនអាចកិនរំលាយសរសៃមីនោះបានឡើយ (មីដេកដក់ក្នុងក្រពះរាប់ថ្ងៃ) បង្កជាអាស៊ីតពុលគីមី។ អ្នកជំងឺចាប់ផ្តើម <strong>ឈឺឆ្អល់ពោះខ្លាំង</strong> ណែនទ្រូង ភើមកមានក្លិនគីមីអាក្រក់ និងក្អួតចង្អោរ.
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align: center;"><span class="step-number">៣</span></td>
+                <td>
+                    <div class="step-title">ម៉ោងទី ១២ (ការឆ្លងទៅកំភ្លៅ - ដំណាក់កាលគ្រោះថ្នាក់បំផុត)</div>
+                    ជាតិពុលជ្រាបចូលទៅក្នុងចរន្តឈាម រត់ទៅបិទស្ទះសរសៃឈាមធំនៅត្រង់ស្រទាប់អាងត្រគាក និង <span class="danger-text">សរសៃឈាម Femoral (សរសៃឈាមធំរត់កាត់កំភ្លៅ)</span>។ គ្រាប់ឈាមចាប់ផ្តើមកកស្ទះ ធ្វើឱ្យអ្នកជំងឺមានអារម្មណ៍ថា <strong>ឈឺចុកៗ រមួលក្រពើ និងចាក់ឆ្អៅៗនៅកំភ្លៅខ្លាំង</strong> ដើរមិនរួច។
+                </td>
+            </tr>
+            <tr>
+                <td style="text-align: center;"><span class="step-number">៤</span></td>
+                <td>
+                    <div class="step-title">ម៉ោងទី ២៤ - ៤៨ (ការរលាយសាច់ដុំ និងការស្លាប់)</div>
+                    សាច់ដុំកំភ្លៅខ្វះឈាមទៅចិញ្ចឹម បង្កជាបាតុភូត <strong>Rhabdomyolysis</strong> (សាច់ដុំរលាយ បញ្ចេញជាតិពុលក្នុងកម្រិតខ្ពស់ហួសហេតុចូលទៅក្នុងតម្រងនោម និងបេះដូង)។ អ្នកជំងឺនឹងមានអាការៈ រឹងមាត់ គាំងបេះដូង និងស្លាប់បាត់បង់ជីវិតទាំងវេទនា។
+                </td>
+            </tr>
+        </table>
+
+        <h2>៤. សេចក្តីព្រមានចុងក្រោយពីគ្រូពេទ្យឯកទេសសរសៃប្រសាទ</h2>
+        <div class="quote-box">
+            "ប្រជាពលរដ្ឋភាគច្រើនតែងយល់ច្រឡំថា ការឈឺកំភ្លៅ គឺមកពីការដើរច្រើន ឬហាត់ប្រាណ។ ប៉ុន្តែសម្រាប់អ្នកដែលចូលចិត្តញ៉ាំមីកញ្ចប់ វាគឺជាសញ្ញាព្រមានចុងក្រោយបង្អស់ថា សរសៃឈាមធំរបស់អ្នកត្រូវបានបិទជិតអស់ហើយ។ ប្រសិនបើអ្នកមានអាការៈឈឺពោះផង និងឈឺកំភ្លៅចាក់ឆ្អៅៗផង បន្ទាប់ពីញ៉ាំមី នោះមានន័យថាជាតិពុលបានគ្រប់គ្រងរាងកាយអ្នកទាំងស្រុងហើយ!"
+            <br><br>
+            <span style="font-weight: bold; color: #1f2937;">— វេជ្ជបណ្ឌិតជំនាញខាងសរសៃឈាម និងជាតិពុលគីមី</span>
+        </div>
+
+        <h2>៥. វិធានការបន្ទាន់ដើម្បីសង្គ្រោះជីវិត</h2>
+        <ul>
+            <li><span class="danger-text">បញ្ឈប់ការញ៉ាំមីកញ្ចប់ភ្លាមៗ៖</span> ទោះជាមីឆ្អិន មីឆៅ ឬមីម៉ាកល្បីៗកម្រិតណាក៏ដោយ។</li>
+            <li><strong>សង្កេតអាការៈខ្លួនឯង៖</strong> ប្រសិនបើអ្នកធ្លាប់ញ៉ាំមី ហើយឥឡូវនេះចាប់ផ្តើមមានអារម្មណ៍ថា ចុកពោះញឹកញាប់ ហើយពេលយប់ឡើងចុកត្រង់កំភ្លៅ ឬស្ពឹកជើង ជិតដល់ពេលដែលអ្នកត្រូវទៅជួបគ្រូពេទ្យជាបន្ទាន់ហើយ។</li>
+            <li><strong>ចែករំលែកឯកសារនេះ៖</strong> ផ្ញើឯកសារនេះទៅកាន់មនុស្សដែលអ្នកស្រឡាញ់ និងមិត្តភក្តិដែលចូលចិត្តញ៉ាំមីជំនួសបាយ ដើម្បីដាស់តឿនពួកគេពីសេចក្តីស្លាប់ដ៏គួរឱ្យរន្ធត់នេះ។</li>
+        </ul>
+
+        <div class="footer-warning">
+            <div class="main-alert">"មីមួយកញ្ចប់ ស្មើនឹងការកាត់បន្ថយអាយុជីវិតរបស់អ្នក ៥ ថ្ងៃ"</div>
+            <p>តើអ្នកពិតជាចង់បញ្ចប់ជីវិតខ្លួនឯង ដោយសារការដាច់សរសៃឈាមកំភ្លៅ និងធ្លាយក្រពះ ព្រោះតែមីមួយកញ្ចប់មែនទេ? ឈប់ញ៉ាំមុនពេលវាយឺតពេល!</p>
+        </div>
+    </div>
+
+</body>
+</html>
